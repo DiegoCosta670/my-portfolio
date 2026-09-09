@@ -1,0 +1,13 @@
+.ThemeToggle{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 2px solid var(--cor-primaria);
+    background-color: var(--cor-fundo);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    transition: background-color 0.3s, transform 0.3s, border-color 0.3s;
+}

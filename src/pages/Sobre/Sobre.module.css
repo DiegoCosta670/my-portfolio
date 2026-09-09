@@ -1,0 +1,66 @@
+.sobre{
+    width: 100%;
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.bio{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    margin-bottom: 1.5rem;
+
+}
+
+.bio span{
+    color: var(--primary);
+    font-weight: bold;
+
+}
+
+.bio strong{
+    color: var(--secondary);
+    font-weight: bold;
+
+}
+
+.textos h2,p {
+    margin-bottom: 2rem ;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.techs{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    font-size: 30px;
+
+}
+
+.icones{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+.bio img{
+    height: 500px;
+    width: 500px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.sobre{
+    background-color: var(--cor-fundo);
+    color: var(--cor-primaria);
+}
